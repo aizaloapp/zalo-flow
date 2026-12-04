@@ -26,11 +26,10 @@
 <p align="center">
   <a href="https://aizalo.com/en/"><img src="https://img.shields.io/badge/🌐_Official_Website-aizalo.com-0068FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website"/></a>
   <a href="https://chromewebstore.google.com/detail/aizalo-flow-chat-companio/ckdbkfocakhkkpjjbcclifdkgikbelan"><img src="https://img.shields.io/badge/🧩_Chrome_Extension-Free_Install-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension"/></a>
-  <a href="https://zalo.me/g/mcihan713"><img src="https://img.shields.io/badge/💬_Community_Support-Zalo_Group-0088FF?style=for-the-badge&logo=zalo&logoColor=white" alt="Zalo Community"/></a>
   <a href="https://aizalo.com/blog/"><img src="https://img.shields.io/badge/📚_Knowledge_Base-Blog_Tutorials-FF6B00?style=for-the-badge" alt="Blog Tutorials"/></a>
 </p>
 
-[🌐 Website](https://aizalo.com) • [🧩 Chrome Extension](https://aizalo.com/guide) • [📺 Video Demo](#-video-walkthrough--quick-setup-tutorial) • [📚 Guides](https://aizalo.com/blog/) • [💬 Zalo Community](https://zalo.me/g/mcihan713) • [Features](#-key-features) • [Download Windows](#-1-click-windows-installer-for-everyone) • [Architecture](#-system-architecture) • [Quick Start](#-quick-start-in-3-minutes) • [Anti-Ban](#-3-layer-anti-ban-defense)
+[🌐 Website](https://aizalo.com) • [🧩 Chrome Extension](https://aizalo.com/guide) • [📺 Video Demo](#-video-walkthrough--quick-setup-tutorial) • [📚 Guides](https://aizalo.com/blog/) • [Features](#-key-features) • [Download Windows](#-1-click-windows-installer-for-everyone) • [Architecture](#-system-architecture) • [Quick Start](#-quick-start-in-3-minutes) • [Anti-Ban](#-3-layer-anti-ban-defense)
 
 <br/>
 

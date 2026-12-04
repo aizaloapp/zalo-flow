@@ -26,11 +26,10 @@
 <p align="center">
   <a href="https://aizalo.com"><img src="https://img.shields.io/badge/🌐_Website_Chính_Thức-aizalo.com-0068FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website"/></a>
   <a href="https://chromewebstore.google.com/detail/aizalo-flow-chat-companio/ckdbkfocakhkkpjjbcclifdkgikbelan"><img src="https://img.shields.io/badge/🧩_Tiện_Ích_Chrome-Cài_Đặt_1--Click-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension"/></a>
-  <a href="https://zalo.me/g/mcihan713"><img src="https://img.shields.io/badge/💬_Cộng_Đồng_Hỗ_Trợ-Nhóm_Zalo-0088FF?style=for-the-badge&logo=zalo&logoColor=white" alt="Zalo Community"/></a>
   <a href="https://aizalo.com/blog/"><img src="https://img.shields.io/badge/📚_Cẩm_Nang-Bài_Viết_Hướng_Dẫn-FF6B00?style=for-the-badge" alt="Blog Tutorials"/></a>
 </p>
 
-[🌐 Website](https://aizalo.com) • [🧩 Tiện Ích Chrome](https://aizalo.com/guide) • [📺 Video Demo](#-video-hướng-dẫn-cài-đặt--sử-dụng) • [📚 Cẩm Nang](https://aizalo.com/blog/) • [💬 Nhóm Zalo](https://zalo.me/g/mcihan713) • [Tính Năng](#-tính-năng-nổi-bật) • [Tải Về Windows](#-tải-về-cài-đặt-1-click-cho-windows) • [Kiến Trúc](#-kiến-trúc-hệ-thống) • [Cài Đặt Nhanh](#-cài-đặt-nhanh-trong-3-phút) • [Anti-Ban](#-hệ-thống-phòng-vệ-anti-ban-3-lớp)
+[🌐 Website](https://aizalo.com) • [🧩 Tiện Ích Chrome](https://aizalo.com/guide) • [📺 Video Demo](#-video-hướng-dẫn-cài-đặt--sử-dụng) • [📚 Cẩm Nang](https://aizalo.com/blog/) • [Tính Năng](#-tính-năng-nổi-bật) • [Tải Về Windows](#-tải-về-cài-đặt-1-click-cho-windows) • [Kiến Trúc](#-kiến-trúc-hệ-thống) • [Cài Đặt Nhanh](#-cài-đặt-nhanh-trong-3-phút) • [Anti-Ban](#-hệ-thống-phòng-vệ-anti-ban-3-lớp)
 
 <br/>
 

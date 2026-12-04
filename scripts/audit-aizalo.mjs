@@ -533,6 +533,39 @@ if (!fs.existsSync(workerPath)) {
   }
 }
 
+// 7. Regression Guard in website/dist/ (No webchat.js, data-zf-open, bot.aizalo.com, mcihan713)
+const distDir = path.join(rootDir, 'website', 'dist');
+if (fs.existsSync(distDir)) {
+  const walkDistHtml = (dir) => {
+    let results = [];
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        results.push(...walkDistHtml(full));
+      } else if (entry.name.endsWith('.html')) {
+        results.push(full);
+      }
+    }
+    return results;
+  };
+  const forbiddenNeedles = ['webchat.js', 'data-zf-open', 'bot.aizalo.com', 'mcihan713'];
+  const distHtmlFiles = walkDistHtml(distDir);
+  let regressionCount = 0;
+  for (const df of distHtmlFiles) {
+    const dContent = fs.readFileSync(df, 'utf8');
+    const relDist = path.relative(distDir, df).replace(/\\/g, '/');
+    for (const needle of forbiddenNeedles) {
+      if (dContent.includes(needle)) {
+        regressionCount++;
+        deduct('technical', 15, `Hồi quy trong website/dist/${relDist}: còn chứa chuỗi cấm "${needle}" (Điều 5.10)`, 'P0');
+      }
+    }
+  }
+  if (regressionCount === 0) {
+    console.log(`   ✔️ Regression Guard website/dist/ (${distHtmlFiles.length} HTML): 0 dấu vết webchat.js / data-zf-open / bot.aizalo.com / mcihan713!`);
+  }
+}
+
 console.log('✅ PASS 1 HOÀN TẤT!\n');
 
 // -----------------------------------------------------------------------------
@@ -628,11 +661,16 @@ async function runPass2() {
     deduct('agentReadiness', 10, `Content Negotiation trả về ${cnContentType} thay vì text/markdown`, 'P1');
   }
 
-  // 6. Check Cloudflare Isolation (app.aizalo.com)
-  console.log('   ✔️ Kiểm tra ranh giới cô lập với SaaS (https://app.aizalo.com)...');
-  const appRes = await safeFetch('https://app.aizalo.com/');
-  if (appRes.status !== 0) {
-    console.log(`   ✔️ SaaS app.aizalo.com hoạt động độc lập (HTTP ${appRes.status}), không bị xung đột Worker Route!`);
+  // 6. Check Legacy Subdomain 301 Redirects (app.aizalo.com & bot.aizalo.com -> https://aizalo.com/)
+  console.log('   ✔️ Kiểm tra chuyển hướng 301 của các subdomain cũ (app.aizalo.com & bot.aizalo.com)...');
+  for (const legacyUrl of ['https://app.aizalo.com/', 'https://bot.aizalo.com/']) {
+    const legRes = await safeFetch(legacyUrl, { redirect: 'manual' });
+    const loc = legRes.headers.get('location') || '';
+    if (legRes.status === 301 && loc === 'https://aizalo.com/') {
+      console.log(`   ✔️ Subdomain cũ ${legacyUrl} đã chuyển hướng 301 chính xác về https://aizalo.com/!`);
+    } else {
+      deduct('technical', 8, `Subdomain cũ ${legacyUrl} phản hồi sai chuyển hướng (HTTP ${legRes.status}, Location: "${loc}", kỳ vọng: 301 -> https://aizalo.com/)`, 'P1');
+    }
   }
 
   // 7. Check Cloud Sandbox API Gateway (RapidAPI & OpenAPI Live Endpoint)

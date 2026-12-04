@@ -8,7 +8,7 @@
 - Tên sản phẩm: Zalo-Flow (AIzalo Community Edition)
 - Website chính thức: https://aizalo.com/
 - Repository GitHub: https://github.com/aizaloapp/zalo-flow
-- Kênh hỗ trợ cộng đồng: https://zalo.me/g/mcihan713
+- Kênh hỗ trợ kỹ thuật: https://zalo.me/0373315784 và https://github.com/aizaloapp/zalo-flow/issues
 - Phiên bản phát hành: v1.5.0
 - Giấy phép: MIT License with Commons Clause Condition v1.0 (Nghiêm cấm thương mại hóa hoặc bán gói SaaS).
 - Tuyên bố pháp lý: Dự án mã nguồn mở độc lập, KHÔNG liên kết, không được ủy quyền, tài trợ hay chứng thực bởi VNG Corporation hay Zalo.
@@ -100,7 +100,7 @@
 **Đáp:** Zalo-Flow không giới hạn. Giới hạn duy nhất là chính sách tự nhiên của Zalo dành cho tài khoản cá nhân (khuyên dùng dưới 500 tin nhắn mỗi ngày để an toàn tuyệt đối).
 
 ### Q18: Tham gia cộng đồng hỗ trợ ở đâu?
-**Đáp:** Bạn có thể tham gia nhóm Zalo hỗ trợ kỹ thuật chính thức tại: https://zalo.me/g/mcihan713 hoặc trao đổi trên GitHub Discussions.
+**Đáp:** Bạn có thể liên hệ hỗ trợ kỹ thuật trực tiếp qua Zalo tại: https://zalo.me/0373315784 hoặc trao đổi, báo lỗi trên GitHub Issues tại: https://github.com/aizaloapp/zalo-flow/issues.
 
 ### Q19: Zalo-Flow có hỗ trợ hẹn giờ gửi tin nhắn cho Zalo cá nhân không?
 **Đáp:** Có. Từ phiên bản v1.1.0, Zalo-Flow hỗ trợ tính năng Hẹn Giờ Gửi Tin Nhắn 1-1 trực tiếp trong từng cuộc trò chuyện trên máy tính Windows. Bạn có thể lên lịch gửi tin kèm hình ảnh, tài liệu và theo dõi thời gian đếm ngược trực quan. Chi tiết xem tại: https://aizalo.com/blog/cach-hen-gio-gui-tin-nhan-zalo-ca-nhan-tu-dong

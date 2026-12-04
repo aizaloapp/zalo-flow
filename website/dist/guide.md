@@ -2,7 +2,7 @@
 
 > **Mục đích:** Tài liệu tri thức chuẩn vàng (Golden AI Knowledge) cung cấp toàn bộ hướng dẫn cài đặt, kích hoạt, cấu hình AI và sử dụng các tính năng của phần mềm Zalo-Flow. Được tối ưu hóa cho AI Mini Second Brain đọc hiểu và tự động tư vấn, hỗ trợ kỹ thuật cho người dùng 24/7.
 > **Trang chủ chính thức:** https://aizalo.com
-> **Cộng đồng Zalo hỗ trợ:** https://zalo.me/g/mcihan713
+> **Zalo hỗ trợ kỹ thuật:** https://zalo.me/0373315784 | **GitHub Issues:** https://github.com/aizaloapp/zalo-flow/issues
 > **Kho mã nguồn & Bản phát hành:** https://github.com/aizaloapp/zalo-flow/releases
 
 ---
@@ -234,4 +234,4 @@
 1. **Quy tắc Deep-Link ưu tiên:** Khi trả lời các câu hỏi về kỹ thuật, cài đặt, chống khóa nick hay kết nối AI, luôn ưu tiên gửi kèm đường link bài viết chi tiết tương ứng trên `https://aizalo.com/blog/...` để khách hàng xem ảnh minh họa trực quan.
 2. **Quy tắc an toàn tài khoản:** Tuyệt đối không bao giờ khuyến khích hoặc hướng dẫn hành vi spam tin nhắn rác cho người lạ, mua bán data trái phép hay phá hoại chính sách Zalo.
 3. **Bảo mật thông tin:** Không yêu cầu người dùng cung cấp mật khẩu Zalo hay mã xác thực OTP. Mọi đăng nhập đều qua mã QR chính thức.
-4. **Hỗ trợ cộng đồng:** Nếu gặp lỗi hệ thống phức tạp, hướng dẫn người dùng tham gia nhóm Zalo hỗ trợ cộng đồng: `https://zalo.me/g/mcihan713` hoặc truy cập trang chủ `https://aizalo.com`.
+4. **Hỗ trợ kỹ thuật:** Nếu gặp lỗi hệ thống phức tạp, hướng dẫn người dùng liên hệ Zalo hỗ trợ trực tiếp: `https://zalo.me/0373315784`, mở issue tại `https://github.com/aizaloapp/zalo-flow/issues`, hoặc truy cập trang chủ `https://aizalo.com`.

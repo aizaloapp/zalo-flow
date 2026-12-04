@@ -99,12 +99,12 @@ Khi chuyển giao hoặc cấu hình tên miền chính (`aizalo.com`) sang Clou
      node scripts/audit-aizalo.mjs
      ```
    - Xác nhận Pass 1 (Static AST/Schema/Links) và Pass 2 (Live Edge CDN, RFC 9264 describedby, Markdown Content Negotiation) đạt **100/100 tuyệt đối trên toàn bộ 4 trụ cột** (On-page SEO, Technical & Schema, GEO, Agent Readiness Level 5) với 0 P0, 0 P1, 0 P2.
-5. **Phân Tầng Phễu Chuyển Đổi Dual-Tier & Bot Demo Routing (Invariant):**
-   - **Tầng 1 (Conversion Hook / Trải Nghiệm Tức Thì):** Toàn bộ Navbar (`.btn-zalo`), Floating Badge cố định góc phải (`.floating-badge`), và nút phụ trong CTA Box (`.cta-box .btn-zalo`) BẮT BUỘC trỏ trực tiếp 1-1 tới số Zalo Bot Demo (`https://zalo.me/0373315784`).
-     - Nhãn Navbar: `🤖 Thử Bot Zalo AI`
-     - Nhãn Floating Badge & CTA Box: `🤖 Trải Nghiệm Thử Bot Zalo AI`
-     - *Mục đích:* Triệt tiêu rào cản e ngại nhóm đông người, kích thích khách hàng bấm vào trò chuyện và tự mình kiểm chứng năng lực AI phản hồi trong 3 giây.
-   - **Tầng 2 (Community Retention / Giao Lưu Kỹ Thuật):** Liên kết Nhóm Zalo (`https://zalo.me/g/mcihan713`) TUYỆT ĐỐI KHÔNG chiếm vị trí Conversion Hook chính. Chỉ duy trì ở khu vực chân trang (Footer) hoặc Section `#community` dành cho thành viên muốn thảo luận chuyên sâu.
+5. **Chuẩn Hóa Kênh Hỗ Trợ Trực Tiếp 1-1 & Phễu Chuyển Đổi (Invariant):**
+   - Toàn bộ điểm chạm hỗ trợ Zalo trên `aizalo.com` BẮT BUỘC trỏ trực tiếp 1-1 tới kênh hỗ trợ kỹ thuật (`https://zalo.me/0373315784`) và tuyệt đối KHÔNG sử dụng lại liên kết nhóm cũ (`mcihan713`):
+     - Nhãn Navbar (`.btn-zalo`): `📞 Zalo Hỗ Trợ` (EN: `📞 Zalo Support`)
+     - Nhãn Hero / CTA Box / Floating Badge (`.floating-badge`): `📞 Zalo Hỗ Trợ Kỹ Thuật` (EN: `📞 Direct Zalo Support` / Floating Badge `Zalo Support`)
+     - Nhãn Section `#community`: `💬 Zalo Hỗ Trợ` (EN: `💬 Zalo Support`)
+   - Kênh trao đổi mã nguồn mở & báo lỗi kỹ thuật công khai sử dụng `https://github.com/aizaloapp/zalo-flow/issues`.
 6. **First-Party Analytics & Edge Proxy Invariant (No Netlify 200! Rewrite):**
    - Không cấu hình rewrite proxy ngoại vi trong file `_redirects` của Cloudflare Pages (Pages chỉ hỗ trợ 301/302 redirect, không hỗ trợ cú pháp Netlify `200!` rewrite).
    - Tệp tracking tĩnh BẮT BUỘC lưu nội bộ tại `website/src/t.js` và sao chép qua `dist/t.js` trong `build.ps1` để phân phối trực tiếp từ Edge CDN Cloudflare Pages.
@@ -128,18 +128,14 @@ Khi chuyển giao hoặc cấu hình tên miền chính (`aizalo.com`) sang Clou
 8. **Blog Semantic Layout & Anti-Regression Invariant:**
    - **Footer Blog Tối Giản:** Mọi bài viết blog BẮT BUỘC chỉ sử dụng cấu trúc footer tối giản `.footer > .container > .footer-bottom`. TUYỆT ĐỐI KHÔNG mang cấu trúc `.footer-links-group` hay `.footer-col` của Landing Page vào bài viết Blog gây mất style CSS.
    - **Related Posts Grid 3 Cột:** Khối `.related-grid` BẮT BUỘC chỉ chứa đúng các thẻ con dạng `<a href="..." class="related-card">` (kèm `.related-card-badge`, `.related-card-title`, `.related-card-desc`, `.related-card-meta`). TUYỆT ĐỐI KHÔNG sử dụng class `.blog-card` hoặc nhúng ảnh thumbnail lớn `.card-thumb` làm vỡ CSS Grid 3 cột sang ngang.
-   - **Bộ Tiện Ích Đầy Đủ:** Mỗi bài viết blog BẮT BUỘC phải có thẻ `floating-badge` ("🤖 Trải Nghiệm Thử Bot Zalo AI"), script điều hướng di động `toggleMenu` và hàm `copyArticleUrl()` kích hoạt nút sao chép link.
+   - **Bộ Tiện Ích Đầy Đủ:** Mỗi bài viết blog BẮT BUỘC phải có thẻ `floating-badge` ("📞 Zalo Hỗ Trợ Kỹ Thuật"), script điều hướng di động `toggleMenu` và hàm `copyArticleUrl()` kích hoạt nút sao chép link.
 9. **Instant Search Indexing Pipeline Invariant (Google Indexing API & IndexNow):**
    - **Bảo mật Chìa khóa Service Account:** File khóa `google-indexing-key.json` BẮT BUỘC nằm trong `.gitignore`, tuyệt đối không commit lên Git hay để lộ credentials. Tài khoản dịch vụ phải được cấp quyền **Chủ sở hữu (Owner)** trong Google Search Console.
    - **Tệp Khóa IndexNow:** Tệp xác thực `website/src/a0e5b1274f8c49d89326d18a39b4f7e2.txt` BẮT BUỘC duy trì tại root và được `website/build.ps1` sao chép sang `website/dist/`.
    - **Tự Động Kích Hoạt Sau Deploy:** Sau khi hoàn tất triển khai Cloudflare Pages (`wrangler pages deploy`), Agent BẮT BUỘC kích hoạt gửi yêu cầu lập chỉ mục qua `scripts/google-index.mjs` và `scripts/indexnow.mjs` (hoặc `npm run index:all`), bảo đảm bài viết mới/cập nhật được Googlebot và ChatGPT Search nhận diện trong vòng vài giây.
-10. **AI Copilot Drawer & WebChat Widget Integration Protocol (Launcher Separation & Event Delegation Invariant):**
-   - **Zero Floating Clutter & Launcher Separation:** Khi tích hợp widget chat hoặc bảng hỏi AI vào các trang đã có sẵn nút Floating Action Badge ("🤖 Trải Nghiệm Thử Bot Zalo AI"), BẮT BUỘC cấu hình thuộc tính `data-hide-launcher="true"` trong thẻ `<script>` nhúng để ẩn hoàn toàn nút tròn nổi ở góc màn hình, tránh tình trạng đè nút gây ức chế thị giác.
-   - **Event Delegation Semantic Triggers (`[data-zf-open]`):** Bảng hỏi AI chỉ được kích hoạt mở thông qua các phần tử điều hướng ngữ nghĩa có gắn cờ `data-zf-open`:
-     - Desktop Navbar: Thẻ `<button class="btn btn-ask-ai" data-zf-open title="...">✨ Hỏi AI</button>` (trang tiếng Anh dùng `✨ Ask AI`).
-     - Mobile Menu Drawer: Thẻ `<button class="btn btn-ask-ai-mobile" data-zf-open onclick="toggleMenu(false)">✨ Hỏi AI Trợ Lý</button>` (trang tiếng Anh dùng `✨ Ask AI Assistant`).
-   - **Ergonomic Shortcut Discipline (No Complex Keycombos):** TUYỆT ĐỐI KHÔNG ghi cứng phím tắt phức tạp (`Ctrl + K`, `Cmd + K`) vào mã nguồn webchat của website công cộng vì dễ gây rối cho người dùng và xung đột thanh địa chỉ trình duyệt. Chỉ duy trì duy nhất phím `Escape` để đóng panel khi đang mở.
-   - **Edge CDN Distribution & Backend Decoupling:** Tệp client của widget BẮT BUỘC được phân phối từ Edge CDN của Cloudflare Pages (`/widget/webchat.js`), đồng thời `website/build.ps1` phải sao chép thư mục `widget/` sang `dist/widget/`. Thuộc tính `data-server` trỏ riêng về endpoint API của bot VPS (`https://bot.aizalo.com`), bảo đảm website tải mượt mà không phụ thuộc vào tình trạng uptime của VPS bot.
+10. **Bất Biến Phủ Định — Cấm Nhúng WebChat Widget & Endpoint VPS Cũ (`bot.aizalo.com`):**
+    - **CẤM TUYỆT ĐỐI** nhúng `/widget/webchat.js`, chèn nút kích hoạt `[data-zf-open]`, hoặc trỏ API tới `https://bot.aizalo.com` trên bất kỳ trang nào thuộc `aizalo.com` (máy chủ VPS bot đã ngừng vận hành; cả `app.aizalo.com` và `bot.aizalo.com` chuyển hướng `301` về `https://aizalo.com/`).
+    - **Kiểm soát hồi quy tự động:** Bộ kiểm định `scripts/audit-aizalo.mjs` (Pass 1) BẮT BUỘC quét toàn bộ tệp `.html` trong `website/dist/` và trừ điểm nghiêm trọng (`P0`) nếu phát hiện bất kỳ dấu vết nào của `webchat.js`, `data-zf-open`, `bot.aizalo.com` hoặc `mcihan713`.
 11. **Clean URLs & Zero-308 Redirect Invariant (`_worker.js` & Internal Links):**
    - Mọi liên kết nội bộ (`<a href="...">`), thẻ `<link rel="canonical">`, `<meta property="og:url">`, Breadcrumb Schema và tệp `sitemap.xml` BẮT BUỘC sử dụng Clean URLs (không chứa đuôi `.html`).
    - Tệp `website/src/_worker.js` BẮT BUỘC duy trì bộ lọc rewrite URL nội bộ cho các request mang đuôi `.html` (trừ `/index.html`) để Cloudflare Pages trả về **HTTP 200 OK trực tiếp**, triệt tiêu 100% mã chuyển hướng 308 gây lỗi thu thập cho AI bots (PerplexityBot, GPTBot).
