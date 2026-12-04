@@ -48,7 +48,10 @@ async function submitToIndexNow(urls) {
 
   const endpoints = [
     { name: 'IndexNow Hub (Multi-Engine)', url: 'https://api.indexnow.org/indexnow' },
-    { name: 'Microsoft Bing (ChatGPT Search & Copilot)', url: 'https://www.bing.com/indexnow' }
+    { name: 'Microsoft Bing (ChatGPT Search & Copilot)', url: 'https://www.bing.com/indexnow' },
+    { name: 'Naver IndexNow Mesh (2-Way Bing Sync)', url: 'https://searchadvisor.naver.com/indexnow' },
+    { name: 'Seznam IndexNow Mesh (2-Way Bing Sync)', url: 'https://search.seznam.cz/indexnow' },
+    { name: 'Yandex IndexNow Mesh (2-Way Bing Sync)', url: 'https://yandex.com/indexnow' }
   ];
 
   for (const ep of endpoints) {

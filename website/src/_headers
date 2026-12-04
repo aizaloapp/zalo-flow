@@ -10,34 +10,43 @@
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  X-Robots-Tag: noindex, nofollow
 
 /.well-known/api-catalog
   Content-Type: application/linkset+json; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /.well-known/mcp.json
   Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /.well-known/agent-card.json
   Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /.well-known/agent-skills/index.json
   Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /.well-known/agent-skills/*/SKILL.md
   Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /openapi.json
   Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /.well-known/openapi.json
   Content-Type: application/json; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /llms.txt
   Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, nofollow
 
 /llms-full.txt
   Content-Type: text/markdown; charset=utf-8
-  X-Robots-Tag: noindex
+  X-Robots-Tag: noindex, nofollow
 
 /assets/*
   Cache-Control: public, max-age=2592000, immutable
